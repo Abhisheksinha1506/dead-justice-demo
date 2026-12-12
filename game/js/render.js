@@ -214,7 +214,7 @@ const RENDER = (() => {
     ctx.fillStyle = '#4fc3f7'; ctx.font = 'bold 44px monospace';
     ctx.fillText('HARBOR NIGHT PROWL', VW / 2, VH / 2 - 70);
     ctx.fillStyle = '#90a4ae'; ctx.font = '15px monospace';
-    ctx.fillText('Unofficial fan game', VW / 2, VH / 2 - 44);
+    ctx.fillText('Stay in the shadows', VW / 2, VH / 2 - 44);
     ctx.fillStyle = '#cfd8dc'; ctx.font = '13px monospace';
     ctx.fillText('Infiltrate the harbor, stay unseen, reach the pier exit.', VW / 2, VH / 2 - 16);
     ctx.fillText('Sneak in shadows. Watch the vision cones. Watch your step on metal.', VW / 2, VH / 2 + 4);

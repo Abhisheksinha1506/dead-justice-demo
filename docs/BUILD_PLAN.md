@@ -1,4 +1,4 @@
-# Build Plan — Harbor Night Prowl Harbor Area Tribute
+# Build Plan — Harbor Night Prowl Harbor Area
 
 ## Mechanics from source (implemented faithfully)
 - Player speeds: sneak .5-1, walk 1.3-1.5, run 3-3.5, crouch 1, roll 3-4 m/s

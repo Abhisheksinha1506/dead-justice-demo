@@ -3,7 +3,6 @@ html5
 lua-source
 stealth-action
 third-person
-fan-game
 browser-game
 html5-canvas
 javascript

@@ -4,7 +4,7 @@
 
 Top-down stealth action: slip past twelve harbor guards, use the shadows and reach the pier exit.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://harbor-night-prowl.vercel.app
 
