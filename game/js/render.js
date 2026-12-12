@@ -71,13 +71,13 @@ const RENDER = (() => {
     // enemy vision cones (only when alert/fight)
     for (const e of s.s.enemies) {
       if (e.dead || (e.state !== 'alert' && e.state !== 'fight')) continue;
-      const grad = ctx.createRadialGradient(X(e.x), Y(e.y), 0, X(e.x), Y(e.y), D.ENEMY.visionFar[1] * scale);
+      const grad = ctx.createRadialGradient(X(e.x), Y(e.y), 0, X(e.x), Y(e.y), e.visionFar[1] * scale);
       const col = e.state === 'fight' ? '255,82,82' : '255,213,79';
       grad.addColorStop(0, `rgba(${col},0.14)`); grad.addColorStop(1, `rgba(${col},0)`);
       ctx.fillStyle = grad;
       ctx.beginPath();
       ctx.moveTo(X(e.x), Y(e.y));
-      ctx.arc(X(e.x), Y(e.y), D.ENEMY.visionFar[1] * scale, e.face - D.ENEMY.visionOuter, e.face + D.ENEMY.visionOuter);
+      ctx.arc(X(e.x), Y(e.y), e.visionFar[1] * scale, e.face - D.ENEMY.visionOuter, e.face + D.ENEMY.visionOuter);
       ctx.closePath(); ctx.fill();
     }
 
