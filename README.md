@@ -1,5 +1,7 @@
 # Dead Justice — Harbor Area Fan Tribute
 
+![Concept art: A woman in a dark coat hides behind cargo crates as armed guards sweep a night harbour with torchlight.](docs/concept-art.svg)
+
 ## Overview
 
 Dead Justice is a fan tribute to Cat Mother Ltd.'s 2003 third-person
