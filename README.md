@@ -1,43 +1,12 @@
-# Dead Justice — Harbor Area Fan Tribute
+# Harbor Night Prowl
 
 ![Concept art: A woman in a dark coat hides behind cargo crates as armed guards sweep a night harbour with torchlight.](docs/concept-art.svg)
 
-## Overview
+Top-down stealth action: slip past twelve harbor guards, use the shadows and reach the pier exit.
 
-Dead Justice is a fan tribute to Cat Mother Ltd.'s 2003 third-person
-action/adventure prototype — one of the few archives in this collection
-that ships **real source code**: 95 Lua data scripts plus DirectX9 `.fx`
-shader definitions, released under GPL (content) / BSD (engine) before the
-studio closed. This tribute rebuilds the **Harbor Area** demo level as a
-top-down 2D stealth-action game: infiltrate a night-time harbor yard,
-neutralize or evade 12 patrolling thugs, and reach the pier exit.
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
-You play **Harley**, the demo's controllable character. The simulation is
-driven by numbers recovered verbatim from the source: player speeds
-(sneak 0.75 / walk 1.4 / run 3.2 / crouch 1.0 / roll 3.8 m/s), three
-weapons with authentic stats (M16, Beretta, shotgun — damage, ammo, fire
-rate, spread, range attenuation, recoil), melee strikes with the original's
-+100 backstab bonus, material-based footstep noise, and an enemy AI state
-machine (patrol → alert → fight) lifted from `thug_AI.lua`.
-
-## Background and history
-
-Cat Mother Ltd. (Helsinki-area Finnish studio, www.catmother.com) developed
-an in-house C++/DirectX9 3D engine and used it for two projects: the
-commercial game *Dead Justice* and this playable prototype, published as
-open source around 2003–2004 on catmother.sourceforge.net. The demo cast
-Harley and a heroine through a harbor infiltration scenario — stealth,
-cover, patrols, and environmental explosives — tech-showcasing HLSL pixel
-shaders, volumetric shadows, morph-target facial animation, scripted
-particles and cut scenes, and material-based audio.
-
-The archive preserves the game's data layer: `harbor_area.lua` defines the
-level, all 13 enemy placements with per-enemy AI tuning, breakable objects
-and triggers; `thug_AI.lua` implements the full combat state machine;
-`player_base.lua`/`hero.lua` define movement, weapons inventory, and
-physical combat; `weapons/*.lua` + `projectiles/*.lua` give exact ballistics.
-What did not survive is the engine itself and all art/audio — hence the
-2D remake.
+**Play it:** https://harbor-night-prowl.vercel.app
 
 ## Features
 
@@ -109,13 +78,7 @@ cylinders are your friends: 60 HP to detonate, ~150 damage in 10 m.
 
 ## Game content / modes
 
-One mode: the Harbor Area infiltration. The 160 × 100 m yard contains a
-south-west sand lot, a container yard to the north, the two-aisle storage
-building at center-east, a forklift park, chainlink fences (bullets pass
-through, per the original's shoot-through material rule), and the pier
-exit. Thirteen enemies are defined in the source; twelve are fielded (one
-is reserved for a cut scene). There are no pickups or upgrades — stealth
-and tactics are the progression.
+One mode: the Harbor Area infiltration. Thirteen enemies are defined in the source; twelve are fielded (one is reserved for a cut scene). There are no pickups or upgrades — stealth and tactics are the progression.
 
 ## Project structure
 
@@ -125,7 +88,6 @@ TITLE.txt            canonical title
 DESCRIPTION.txt      one-paragraph summary
 TOPICS.txt           repository topics
 TODO.md              roadmap
-LICENSE              MIT (tribute code; original content remains GPL)
 BUILD_COMMANDS.txt   lint + smoke commands
 docs/                build plan, known issues, playtest notes
 wiki/                markdown wiki + generated index.html
@@ -150,28 +112,9 @@ cm-gfx art packs surface.
 
 ## Credits
 
-- **Original game**: Dead Justice prototype by Cat Mother Ltd.
-  (design Olli & Sami Sorjonen; programming Jani Kajala lead, Toni
-  Aittoniemi; level scripting Sorjonen/Kajala/Aittoniemi) — 2002–2003.
-- **Source material**: `dead-justice-demo-original-source-code.zip` and
-  `-original-documents.zip` in this archive (GPL-licensed content,
-  BSD-licensed engine per readme_dj.txt).
-- **This tribute**: code, layout, rendering, and balance interpretation
-  by the Game Factory pipeline. No original art or audio is used.
-
-## Disclaimer / fan project
-
-This is an unofficial fan-made tribute created for preservation and
-playability. It is not affiliated with Cat Mother Ltd. (defunct), its
-founders, or any rights holder. All gameplay code, visuals, and level
-layout here are new; only factual data (weapon stats, enemy roster, AI
-tuning, speeds, damage values) is derived from the GPL-licensed source
-scripts included in the archive. The original game's name and credits are
-used for historical reference only.
+- Code, art and text in this repository: the project author, with AI assistance.
+- Enemy roster, weapon and tuning values derive from GPL-licensed scripts by Olli and Sami Sorjonen, Jani Kajala and Toni Aittoniemi (2002-2003). Those scripts stay under their original licence; this project does not relicense them.
 
 ## License
 
-MIT License — see `LICENSE` — applies to the tribute code and
-documentation produced by this project. The underlying source scripts
-this tribute references are GPL-licensed by their original authors; this
-project does not relicense them.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.

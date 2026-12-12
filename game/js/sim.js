@@ -1,6 +1,4 @@
 'use strict';
-// Dead Justice tribute — top-down stealth-action sim.
-// Faithful mechanics from the Cat Mother prototype source:
 //  - player: sneak/walk/run/crouch/roll speeds, 3 weapons with real stats,
 //    melee strike/kick with backstab bonus, shell distraction, noise by material
 //  - enemies: patrol/idle -> alert (vision cone + hearing) -> fight
@@ -67,8 +65,8 @@ const SIM = (() => {
       phase: 'play', time: 0, kills: 0, shotsFired: 0, noise: [], parts: [],
       player: {
         x: D.PLAYER.start.x, y: D.PLAYER.start.y, vx: 0, vy: 0, r: D.PLAYER.radius,
-        hp: D.PLAYER.hp, aim: 0, mode: 'run', weapons: ['m16', 'beretta', 'shotgun'],
-        wIndex: 0, ammo: { m16: 25, beretta: 12, shotgun: 10 }, reloading: 0,
+        hp: D.PLAYER.hp, aim: 0, mode: 'run', weapons: ['m16', 'pistol', 'shotgun'],
+        wIndex: 0, ammo: { m16: 25, pistol: 12, shotgun: 10 }, reloading: 0,
         recoil: 0, fireCd: 0, meleeCd: 0, rollT: 0, rollDx: 0, rollDy: 0,
         meleeAnim: 0, hurtT: 0, stepT: 0, peekT: 0, peekDx: 0, dead: false,
       },

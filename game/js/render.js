@@ -212,9 +212,9 @@ const RENDER = (() => {
     ctx.fillStyle = g; ctx.fillRect(0, 0, VW, VH);
     ctx.textAlign = 'center';
     ctx.fillStyle = '#4fc3f7'; ctx.font = 'bold 44px monospace';
-    ctx.fillText('DEAD JUSTICE', VW / 2, VH / 2 - 70);
+    ctx.fillText('HARBOR NIGHT PROWL', VW / 2, VH / 2 - 70);
     ctx.fillStyle = '#90a4ae'; ctx.font = '15px monospace';
-    ctx.fillText('Harbor Area — fan tribute to the Cat Mother prototype (2003)', VW / 2, VH / 2 - 44);
+    ctx.fillText('Unofficial fan game', VW / 2, VH / 2 - 44);
     ctx.fillStyle = '#cfd8dc'; ctx.font = '13px monospace';
     ctx.fillText('Infiltrate the harbor, stay unseen, reach the pier exit.', VW / 2, VH / 2 - 16);
     ctx.fillText('Sneak in shadows. Watch the vision cones. Watch your step on metal.', VW / 2, VH / 2 + 4);

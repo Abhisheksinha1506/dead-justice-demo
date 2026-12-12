@@ -1,1 +1,1 @@
-Dead Justice is a fan tribute to Cat Mother's 2003 third-person action prototype. Its Lua source survives: this top-down stealth-action recreation drops you into the Harbor Area as Harley — sneak past 12 patrol thugs with real vision cones, hearing, and weapon stats, then reach the pier exit.
+Top-down stealth action: slip past twelve harbor guards, use the shadows and reach the pier exit.

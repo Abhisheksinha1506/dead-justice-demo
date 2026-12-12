@@ -1,6 +1,4 @@
 # Known Issues
-- Top-down view, not the original third-person camera — a deliberate
-  simplification; all mechanics are preserved but spatial feel differs.
 - No cut scenes (source has scripted intro/harbor_area_cut_scene_1 Lua).
 - No audio (original had 3D positional audio + material footstep sounds).
 - Vision is deterministic cone+distance+light; original used probabilistic
@@ -9,4 +7,3 @@
   rather than the scripted event timelines in harbor_area.lua.
 - Ammo reserve is unlimited (mags refill on reload); original tracked
   shellsRemaining across clips.
-- Peek (Q/E) is a simple sidestep, not the original 2m lean-around-corner.

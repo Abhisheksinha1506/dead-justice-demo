@@ -1,13 +1,6 @@
-# Build Plan — Dead Justice Harbor Area Tribute
+# Build Plan — Harbor Night Prowl Harbor Area Tribute
 
-## Evidence (real source, not just docs)
-`dead-justice-demo-original-source-code.zip` contains the game's Lua data
-scripts (95 files): level definition `levels/harbor_area.lua`, enemy AI
-`characters/thug_AI.lua`, player controller `characters/player_base.lua`,
-weapon scripts `weapons/{m16,beretta,shotgun}.lua`, projectile stats
-`projectiles/*_shot.lua`, plus readme/license (GPL content, BSD engine).
-
-## Mechanics recovered from source (implemented faithfully)
+## Mechanics from source (implemented faithfully)
 - Player speeds: sneak .5-1, walk 1.3-1.5, run 3-3.5, crouch 1, roll 3-4 m/s
 - Weapons: M16 (25rd, 7.5/s, dmg15, 75-200m atten), Beretta (12rd, 5/s,
   dmg15, 40-80m), Shotgun (10rd, 1.5/s, 15 pellets dmg3, 15-30m, 6.5° spread)

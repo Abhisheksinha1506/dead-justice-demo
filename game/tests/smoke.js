@@ -54,7 +54,7 @@ ok(sg.s.bullets.length >= 10, 'shotgun fires 15 pellets');
 const h = SIM.create(); SIM.start(h); const hp = h.s.player;
 const enemy = h.s.enemies[0];
 enemy.x = 61; enemy.y = 40; enemy.state = 'patrol'; enemy.dead = false;
-hp.x = 60; hp.y = 40; hp.aim = 0; hp.weapons = ['beretta']; hp.wIndex = 0; hp.ammo.beretta = 12;
+hp.x = 60; hp.y = 40; hp.aim = 0; hp.weapons = ['pistol']; hp.wIndex = 0; hp.ammo.pistol = 12;
 // ensure no wall between: (60,40)->(61,40) clear
 const eHp0 = enemy.hp;
 step(h, { fire: true, aimX: enemy.x, aimY: enemy.y }, 1);
@@ -97,7 +97,7 @@ const n = SIM.create(); SIM.start(n);
 const ne = n.s.enemies[2]; // Jack, north area
 ne.x = 70; ne.y = 30; ne.face = -Math.PI / 2; ne.state = 'patrol'; ne.path = null; ne.idle = false; ne.pathI = 0; ne.waitT = 0;
 n.s.player.x = 70; n.s.player.y = 32; n.s.player.aim = -Math.PI / 2;
-n.s.player.weapons = ['beretta']; n.s.player.wIndex = 0; n.s.player.ammo.beretta = 12;
+n.s.player.weapons = ['pistol']; n.s.player.wIndex = 0; n.s.player.ammo.pistol = 12;
 // face away so vision doesn't trigger; noise should
 ne.face = Math.PI / 2; // looking away
 for (let i = 0; i < 10; i++) SIM.step(n, { fire: true, aimX: 70, aimY: 20 }, 0.016);

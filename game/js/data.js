@@ -1,6 +1,5 @@
+// Enemy roster, weapon and tuning values derive from GPL-licensed scripts; see Credits in README.md.
 'use strict';
-// Dead Justice — Fan Tribute. All values adapted from the surviving Lua
-// source (Cat Mother prototype, 2003): weapons/*.lua, characters/*.lua,
 // levels/harbor_area.lua. Units: meters; 1 m = PX px on screen.
 const DATA = (() => {
   const PX = 14; // pixels per meter
@@ -72,7 +71,7 @@ const DATA = (() => {
   ];
   const AMBIENT_LIGHT = 0.18; // night harbor
 
-  // ---- player (Harley, hero.lua / player_base.lua) ----
+  // ---- player (Jett, hero.lua / player_base.lua) ----
   const PLAYER = {
     hp: 100,
     radius: 0.35,
@@ -88,7 +87,7 @@ const DATA = (() => {
   // dmgAt(range): linear attenuation from attenStart to maxRange
   const WEAPONS = {
     m16:     { name: 'M16',     ammo: 25, mag: 25, rate: 7.5, auto: true,  pellets: 1,  dmg: 15, spread: 1.0, recoil: 0.75, recoilMax: 7, attenStart: 75, maxRange: 200, reload: 2.2, noise: 30, tracer: '#ffd54f' },
-    beretta: { name: 'Beretta', ammo: 12, mag: 12, rate: 5,   auto: false, pellets: 1,  dmg: 15, spread: 0.4, recoil: 3,    recoilMax: 10, attenStart: 40, maxRange: 80,  reload: 1.6, noise: 30, tracer: '#a5d6a7' },
+    pistol: { name: 'Pistol', ammo: 12, mag: 12, rate: 5,   auto: false, pellets: 1,  dmg: 15, spread: 0.4, recoil: 3,    recoilMax: 10, attenStart: 40, maxRange: 80,  reload: 1.6, noise: 30, tracer: '#a5d6a7' },
     shotgun: { name: 'Shotgun', ammo: 10, mag: 10, rate: 1.5, auto: false, pellets: 15, dmg: 3,  spread: 6.5, recoil: 10,   recoilMax: 12, attenStart: 15, maxRange: 30,  reload: 2.8, noise: 30, tracer: '#ff8a65' },
   };
   const BULLET_SPEED = 55; // m/s
@@ -102,13 +101,13 @@ const DATA = (() => {
     { name: 'Jack Thug',         weapon: 'm16',     path: [[60, 8], [90, 8], [120, 8], [140, 20]],  stupidity: .2, aggressiveness: .5, chicken: 0,   shootDelay: .2,  aimErr: 2,  lowHp: 0,  visionFar: [40, 55], hearing: .45, vision: .15 },
     { name: 'George Thug',       weapon: 'shotgun', path: null, pos: [144, 84],             stupidity: .2, aggressiveness: .8, chicken: .2, shootDelay: .2,  aimErr: 3,  lowHp: 33, visionFar: [20, 50], hearing: .45, vision: .05, idle: true },
     { name: 'Tim Thug',          weapon: 'shotgun', path: [[44, 60], [52, 60], [52, 68], [44, 68]], stupidity: .3, aggressiveness: .7, chicken: .1, shootDelay: .3,  aimErr: 4,  lowHp: 15, visionFar: [20, 50], hearing: .45, vision: .05 },
-    { name: 'Bert Patrol',       weapon: 'beretta', path: [[126, 70], [132, 74], [124, 79.5], [118, 74.5]], stupidity: .25, aggressiveness: .5, chicken: .2, shootDelay: .3, aimErr: 4, lowHp: 15, visionFar: [20, 50], hearing: .58, vision: .05 },
+    { name: 'Bert Patrol',       weapon: 'pistol', path: [[126, 70], [132, 74], [124, 79.5], [118, 74.5]], stupidity: .25, aggressiveness: .5, chicken: .2, shootDelay: .3, aimErr: 4, lowHp: 15, visionFar: [20, 50], hearing: .58, vision: .05 },
     { name: 'Sam Thug',          weapon: 'shotgun', path: [[84, 90], [100, 92], [96, 86], [82, 84]], stupidity: .4, aggressiveness: .7, chicken: .2, shootDelay: .3,  aimErr: 4,  lowHp: 30, visionFar: [20, 50], hearing: .58, vision: .05, retreat: true },
     { name: 'Shooter Thug',      weapon: 'shotgun', path: [[20, 66], [30, 64], [34, 72], [22, 74]], stupidity: .5, aggressiveness: 1.0, chicken: 0, shootDelay: .3,  aimErr: 5,  lowHp: 10, visionFar: [20, 50], hearing: .58, vision: .05 },
     { name: 'Joe Thug',          weapon: 'shotgun', path: [[108, 20], [117, 21.5], [122, 36], [111, 34]], stupidity: .5, aggressiveness: 1.0, chicken: 0, shootDelay: .3,  aimErr: 5,  lowHp: 0,  visionFar: [20, 50], hearing: .58, vision: .05 },
-    { name: 'Hart Thug',         weapon: 'beretta', path: [[142, 20], [146, 30], [144, 44], [138, 40]], stupidity: .5, aggressiveness: 1.0, chicken: 0, shootDelay: .3,  aimErr: 5,  lowHp: 10, visionFar: [20, 50], hearing: .45, vision: .05 },
-    { name: 'Bill Thug',         weapon: 'beretta', path: [[16, 80], [28, 82], [36, 90], [20, 92]], stupidity: .5, aggressiveness: .8, chicken: .5, shootDelay: .5,  aimErr: 6,  lowHp: 45, visionFar: [20, 50], hearing: .25, vision: .15 },
-    { name: 'Ronald McThug',     weapon: 'beretta', pos: [62, 88],                          stupidity: .5, aggressiveness: .8, chicken: 0,   shootDelay: .3,  aimErr: 4,  lowHp: 0,  visionFar: [20, 50], hearing: .45, vision: .15, idle: true },
+    { name: 'Hart Thug',         weapon: 'pistol', path: [[142, 20], [146, 30], [144, 44], [138, 40]], stupidity: .5, aggressiveness: 1.0, chicken: 0, shootDelay: .3,  aimErr: 5,  lowHp: 10, visionFar: [20, 50], hearing: .45, vision: .05 },
+    { name: 'Bill Thug',         weapon: 'pistol', path: [[16, 80], [28, 82], [36, 90], [20, 92]], stupidity: .5, aggressiveness: .8, chicken: .5, shootDelay: .5,  aimErr: 6,  lowHp: 45, visionFar: [20, 50], hearing: .25, vision: .15 },
+    { name: 'Ron Thug',     weapon: 'pistol', pos: [62, 88],                          stupidity: .5, aggressiveness: .8, chicken: 0,   shootDelay: .3,  aimErr: 4,  lowHp: 0,  visionFar: [20, 50], hearing: .45, vision: .15, idle: true },
   ];
   const ENEMY = { hp: 60, radius: 0.35, patrolSpeed: 1.2, alertSpeed: 1.6, fightSpeed: 2.6, meleeRange: 1.6, visionInner: 40 * Math.PI / 180, visionOuter: 90 * Math.PI / 180, alertTime: 20, meleeDmg: 15, meleeBackstab: 115 };
 
